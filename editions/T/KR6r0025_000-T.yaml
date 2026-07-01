@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0025/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋迦譜
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T50/T50n2040.xml
+    old_id: T50n2040
+hash: sha256:d5f0e360c8a8373c0e85866d843ce4c72b9dea5192019ee21063c87ff9d197f3
